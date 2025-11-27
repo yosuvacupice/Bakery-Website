@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakery Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ====================== HEADER ==================== -->
+    <header>
+        <div class="header_container_1">
+            <h2>Free Deliver Above 999</h2>
+            <h2>Get 25%Off for first order</h2>
+            <h2 class="green_blink">Call-123-456-789</h2>
+        </div>
+        <div class="header_container_2">
+            <div class="header_part_1">
+                <h2>Bakery</h2>
+            </div>
+            <div class="header_part_2">
+                <div class="header_part_2_top" id="header-placeholder-change">
+                    <input type="text" placeholder="Search Product">
+                    <i class="fa-solid fa-magnifying-glass" onclick="openPage()"></i>
+                </div>
+                <div class="header_part_2_bottom">
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="category.html">Categories</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="header_part_3">
+                <img src="assets/pexels-cristian-rojas-8446838.png" alt="Header Profile Image" id="header-img">
+                <div class="header_image_popup" id="header-image-popup">
+                    <h2>My Accounts</h2>
+                    <ul>
+                        <li><a href="personal.html">Personal Information</a></li>
+                        <li><a href="myorder.html">My Order</a></li>
+                        <li><a href="tracking.html">Tracking Order</a></li>
+                        <li><a href="password.html">Password Manager</a></li>
+                        <li><a href="logout.html">Logout</a></li>
+                    </ul>
+                </div>
+                <i class="fa-regular fa-heart" onclick="window.location.href='whislist.html'" id="heart-with-dot"></i>
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <i class="fa-regular fa-bell" id="header-icon"></i>
+                <div id="header-icon-container">
+                    <button id="header-icon-container-close-btn">X</button>
+                    <h3>Today’s Special: 20% Off All Brownies & Biscuits — Limited Time Only!</h3>
+                    <p>
+                        Swing by or order online to enjoy our freshly baked treats at a special price. 
+                        Offer valid until 6 PM today — don’t miss out on the warm, chocolatey goodness!.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== WHISLIST SECTION ==================== -->
+    <div class="whislist_container">
+        <div class="whislist_part_1">
+            <h2>Product</h2>
+            <h2>Names</h2>
+            <h2>Price</h2>
+            <h2>Date Added</h2>
+            <h2>Stock Status</h2>
+        </div>
+        <div class="whislist_part_2">
+            <img src="assets/0016ebb8-d67c-4e97-88ae-fefa8abda763 1.png" alt="Whislist Part 2 Image">
+            <h2>Birthday Browny Mac</h2>
+            <p>$850</p>
+            <h2>22 August 2025</h2>
+            <p>InStock</p>
+            <button onclick="window.location.href='cart.html'">Add to Cart</button>
+        </div>
+        <div class="whislist_part_3">
+            <h2>Wishlist link</h2>
+            <input type="text" placeholder="http/:example.com">
+            <button>Copy link</button>
+            <h4>Clear Wishlist</h4>
+            <h3></h3>
+            <button onclick="window.location.href='cart.html'">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- ====================== FOOTER ==================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_part_1">
+                <h2>Bakery</h2>
+            </div>
+            <div class="footer_part_2">
+                <h3>Customer Service</h3>
+                <h3>My Account</h3>
+                <h3>Checkup</h3>
+                <h3>FAQ</h3>
+                <h3>Return</h3>
+            </div>
+            <div class="footer_part_3">
+                <h3>Company</h3>
+                <h3>About us</h3>
+                <h3>Blogs</h3>
+                <h3>Contact us</h3>
+                <h3>Career</h3>
+            </div>
+            <div class="footer_part_4">
+                <h3>Our information</h3>
+                <h3>Privacy</h3>
+                <h3>Terms & Condition</h3>
+                <h3>Customer Feed back</h3>
+            </div>
+            <div class="footer_part_5">
+                <h3>Mobile: 123-456-789</h3>
+                <h3>Email_Bakery@gmail.com</h3>
+                <h3>Address : 12,,north city-001</h3>
+                <div class="footer_social_links">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <p>© 2025 Bakery. co. All rights reserved.</p>
+            <h3>Terms & Conditions | Privacy Policy</h3>
+        </div>
+    </footer>
+
+    <!-- ====================== JS ==================== -->
+    <script src="script.js"></script>
+</body>
+</html>

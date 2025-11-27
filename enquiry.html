@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakery Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ====================== HEADER ==================== -->
+    <header>
+        <div class="header_container_1">
+            <h2>Free Deliver Above 999</h2>
+            <h2>Get 25%Off for first order</h2>
+            <h2 class="green_blink">Call-123-456-789</h2>
+        </div>
+        <div class="header_container_2">
+            <div class="header_part_1">
+                <h2>Bakery</h2>
+            </div>
+            <div class="header_part_2">
+                <div class="header_part_2_top" id="header-placeholder-change">
+                    <input type="text" placeholder="Search Product">
+                    <i class="fa-solid fa-magnifying-glass" onclick="openPage()"></i>
+                </div>
+                <div class="header_part_2_bottom">
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="category.html">Categories</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html" class="header_link_active">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="header_part_3">
+                <img src="assets/pexels-cristian-rojas-8446838.png" alt="Header Profile Image" id="header-img">
+                <div class="header_image_popup" id="header-image-popup">
+                    <h2>My Accounts</h2>
+                    <ul>
+                        <li><a href="personal.html">Personal Information</a></li>
+                        <li><a href="myorder.html">My Order</a></li>
+                        <li><a href="tracking.html">Tracking Order</a></li>
+                        <li><a href="password.html">Password Manager</a></li>
+                        <li><a href="logout.html">Logout</a></li>
+                    </ul>
+                </div>
+                <i class="fa-regular fa-heart" onclick="window.location.href='whislist.html'"></i>
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <i class="fa-regular fa-bell" id="header-icon"></i>
+                <div id="header-icon-container">
+                    <button id="header-icon-container-close-btn">X</button>
+                    <h3>Today’s Special: 20% Off All Brownies & Biscuits — Limited Time Only!</h3>
+                    <p>
+                        Swing by or order online to enjoy our freshly baked treats at a special price. 
+                        Offer valid until 6 PM today — don’t miss out on the warm, chocolatey goodness!.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ====================== ENQUIRY SECTION ==================== -->
+    <div class="enquiry_section_container">
+        <div class="enquiry_section_left">
+            <div class="enquiry_section_left_flex">
+                <div>
+                    <h2>First Name*</h2>
+                    <input type="text" placeholder="Ex.jhon" required class="contact_placeholder">
+                </div>
+                <div>
+                    <h2>Last Name*</h2>
+                    <input type="text" placeholder="Ex.Doe" required class="contact_placeholder">
+                </div>
+            </div>
+            <div class="enquiry_section_left_flex">
+                <div>
+                    <h2>E-mail*</h2>
+                    <input type="email" placeholder="example@gmail.com" required class="contact_placeholder">
+                </div>
+                <div>
+                    <h2>Phone*</h2>
+                    <input type="number" placeholder="enter phone num" required class="contact_placeholder">
+                </div>
+            </div>
+            <div>
+                <h2>Subject*</h2>
+                <input type="text" placeholder="Enter here" required class="contact_placeholder">
+            </div>
+            <div>
+                <h2>Your Message*</h2>
+                <textarea rows="7" required placeholder="Enter here" class="contact_placeholder"></textarea>
+            </div>
+        </div>
+        <div class="enquiry_section_right">
+            <img src="assets/19c3ed39-b147-4e02-bd84-ea0030d60dfe 5.png" alt="Enquiry Image">
+        </div>
+    </div>
+
+    <!-- ====================== FOOTER ==================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_part_1">
+                <h2>Bakery</h2>
+            </div>
+            <div class="footer_part_2">
+                <h3>Customer Service</h3>
+                <h3>My Account</h3>
+                <h3>Checkup</h3>
+                <h3>FAQ</h3>
+                <h3>Return</h3>
+            </div>
+            <div class="footer_part_3">
+                <h3>Company</h3>
+                <h3>About us</h3>
+                <h3>Blogs</h3>
+                <h3>Contact us</h3>
+                <h3>Career</h3>
+            </div>
+            <div class="footer_part_4">
+                <h3>Our information</h3>
+                <h3>Privacy</h3>
+                <h3>Terms & Condition</h3>
+                <h3>Customer Feed back</h3>
+            </div>
+            <div class="footer_part_5">
+                <h3>Mobile: 123-456-789</h3>
+                <h3>Email_Bakery@gmail.com</h3>
+                <h3>Address : 12,,north city-001</h3>
+                <div class="footer_social_links">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <p>© 2025 Bakery. co. All rights reserved.</p>
+            <h3>Terms & Conditions | Privacy Policy</h3>
+        </div>
+    </footer>
+
+    <!-- ====================== JS ==================== -->
+    <script>
+        // HEADER IMAGE POPUP
+        const header_image = document.getElementById("header-img");
+        const header_image_popup_container = document.getElementById("header-image-popup");
+        header_image.addEventListener("click", function() {
+        if(header_image_popup_container.style.display === "none" || header_image_popup_container.style.display === "") {
+            header_image_popup_container.style.display = "block";
+            const rect = header_image.getBoundingClientRect();
+            header_image_popup_container.style.top = rect.bottom + "px";
+            header_image_popup_container.style.left = rect.left + "px";
+        } else {
+            header_image_popup_container.style.display = "none";
+        }
+        });
+
+        // HEADER PLACEHOLDER CHANGE
+        document.addEventListener("DOMContentLoaded", function () {
+        const searchBox = document.querySelector("#header-placeholder-change input");
+        if (searchBox) {
+            const container = document.querySelector("#header-placeholder-change");
+            container.addEventListener("click", function () {
+            setTimeout(() => {
+                searchBox.placeholder = "Browney birthday cake";
+            }, 1000);
+            });
+        }
+        });
+
+
+        // HEADER ICON
+        document.addEventListener("DOMContentLoaded", function() {
+        const header_icon = document.getElementById("header-icon");
+        const header_container = document.getElementById("header-icon-container");
+        const header_closeBtn = document.getElementById("header-icon-container-close-btn");
+        header_icon.addEventListener("click", function() {
+            header_container.style.display = "block";
+        });
+        header_closeBtn.addEventListener("click", function() {
+            header_container.style.display = "none";
+        });
+        });
+
+        // INPUT CHANGE
+        const contactFields = document.querySelectorAll(".contact_placeholder");
+        const placeholders = [
+            "Amjath",
+            "Althaf",
+            "amjann@gmail.com",
+            "7867980688",
+            "Product Status",
+            "hi team status of my product pls check"
+        ];
+        contactFields.forEach((field, index) => {
+            field.addEventListener("click", () => {
+                setTimeout(() => {
+                    field.placeholder = placeholders[index];
+                }, 1000);
+            });
+        });
+    </script>
+</body>
+</html>

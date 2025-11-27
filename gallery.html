@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakery Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ====================== HEADER ==================== -->
+    <header>
+        <div class="header_container_1">
+            <h2>Free Deliver Above 999</h2>
+            <h2>Get 25%Off for first order</h2>
+            <h2 class="green_blink">Call-123-456-789</h2>
+        </div>
+        <div class="header_container_2">
+            <div class="header_part_1">
+                <h2>Bakery</h2>
+            </div>
+            <div class="header_part_2">
+                <div class="header_part_2_top" id="header-placeholder-change">
+                    <input type="text" placeholder="Search Product">
+                    <i class="fa-solid fa-magnifying-glass" onclick="openPage()"></i>
+                </div>
+                <div class="header_part_2_bottom">
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="category.html">Categories</a></li>
+                        <li><a href="gallery.html" class="header_link_active">Gallery</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="header_part_3">
+                <img src="assets/pexels-cristian-rojas-8446838.png" alt="Header Profile Image" id="header-img">
+                <div class="header_image_popup" id="header-image-popup">
+                    <h2>My Accounts</h2>
+                    <ul>
+                        <li><a href="personal.html">Personal Information</a></li>
+                        <li><a href="myorder.html">My Order</a></li>
+                        <li><a href="tracking.html">Tracking Order</a></li>
+                        <li><a href="password.html">Password Manager</a></li>
+                        <li><a href="logout.html">Logout</a></li>
+                    </ul>
+                </div>
+                <i class="fa-regular fa-heart" onclick="window.location.href='whislist.html'"></i>
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <i class="fa-regular fa-bell" id="header-icon"></i>
+                <div id="header-icon-container">
+                    <button id="header-icon-container-close-btn">X</button>
+                    <h3>Today’s Special: 20% Off All Brownies & Biscuits — Limited Time Only!</h3>
+                    <p>
+                        Swing by or order online to enjoy our freshly baked treats at a special price. 
+                        Offer valid until 6 PM today — don’t miss out on the warm, chocolatey goodness!.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ====================== GALLERY SECTION 1 ==================== -->
+    <div class="gallery_section_1">
+        <h2>Gallery</h2>
+        <h3>Our delicious creation</h3>
+        <p>
+            From artisan breads to decadent pastries, each item is crafted with love and the finest ingredients
+        </p>
+        <div class="gallery_section_1_container">
+            <div>
+                <img src="assets/Frame 427318938.png" alt="Gallery Section 1 Image 1">
+                <div class="blink_overlay_1"></div>
+            </div>
+            <div>
+                <img src="assets/Delicious buttery croissant pastry baked breakfast… 5.png" alt="Gallery Section 1 Image 2">
+                <div class="blink_overlay_1"></div>
+            </div>
+            <div>
+                <img src="assets/b49cf448-4950-4826-b46a-a27691d927c8 1.png" alt="Gallery Section 1 Image 3">
+                <div class="blink_overlay_1"></div>
+            </div>
+            <div>
+                <img src="assets/Spandauer is the most classic of all Danish… 1.png" alt="Gallery Section 1 Image 4">
+                <div class="blink_overlay_1"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ====================== GALLERY SECTION 2 ==================== -->
+    <div class="gallery_section">
+        <div class="gallery_fixed_box">
+            <img src="assets/2c689872-47fd-437c-8b5c-de6d669d40ae 1.png" class="gallery_fixed_img" alt="Gallery section 2 slider Image">
+        </div>
+        <div class="gallery_container" id="gallery-slider">
+            <div class="gallery_slider">
+                <img src="assets/4f9a22fc-4880-4f7e-a176-69d3a666dfbb 2.png" alt="Gallery section 2 slider Image">
+            </div>
+            <div class="gallery_slider" id="gallery_section_slide_image_3">
+                <img src="assets/Spandauer is the most classic of all Danish… 3.png" alt="Gallery section 2 slider Image">
+            </div>
+            <div class="gallery_slider">
+                <img src="assets/b49cf448-4950-4826-b46a-a27691d927c8 4.png" alt="Gallery section 2 slider Image">
+            </div>
+            <div class="gallery_slider">
+                <img src="assets/Delicious buttery croissant pastry baked breakfast… 4.png" alt="Gallery section 2 slider Image">
+            </div>
+            <div class="gallery_slider">
+                <img src="assets/A well-known protein called gluten, which is part… 3.png" alt="Gallery section 2 slider Image">
+            </div>
+        </div>
+    </div>
+
+    <!-- ====================== GALLERY SECTION 3 ==================== -->
+    <div class="gallery_section_3_container">
+        <div class="gallery_section_3_blog">
+            <img src="assets/b49cf448-4950-4826-b46a-a27691d927c8 1.png" alt="Decadent Chocolate Cake">
+            <h2>Decadent Chocolate Cake</h2>
+            <p>
+                Rich chocolate layers with smooth ganache frosting
+            </p>
+        </div>
+        <div class="gallery_section_3_blog">
+            <img src="assets/Spandauer is the most classic of all Danish… 1.png" alt="Buttery Croissants">
+            <h2>Buttery Croissants</h2>
+            <p>
+                Flaky, buttery pastries baked fresh every morning
+            </p>
+        </div>
+        <div class="gallery_section_3_blog">
+            <img src="assets/Delicious buttery croissant pastry baked breakfast… 5.png" alt="Artisan Sourdough">
+            <h2>Artisan Sourdough</h2>
+            <p>
+                Traditional sourdough with a perfect crust and tangy flavo
+            </p>
+        </div>
+        <div class="gallery_section_3_blog">
+            <img src="assets/Frame 427318938.png" alt="Artisan Bagels">
+            <h2>Artisan Bagels</h2>
+            <p>
+                Hand-rolled bagels with various toppings and flavors
+            </p>
+        </div>
+    </div>
+
+    <!-- ====================== FOOTER ==================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_part_1">
+                <h2>Bakery</h2>
+            </div>
+            <div class="footer_part_2">
+                <h3>Customer Service</h3>
+                <h3>My Account</h3>
+                <h3>Checkup</h3>
+                <h3>FAQ</h3>
+                <h3>Return</h3>
+            </div>
+            <div class="footer_part_3">
+                <h3>Company</h3>
+                <h3>About us</h3>
+                <h3>Blogs</h3>
+                <h3>Contact us</h3>
+                <h3>Career</h3>
+            </div>
+            <div class="footer_part_4">
+                <h3>Our information</h3>
+                <h3>Privacy</h3>
+                <h3>Terms & Condition</h3>
+                <h3>Customer Feed back</h3>
+            </div>
+            <div class="footer_part_5">
+                <h3>Mobile: 123-456-789</h3>
+                <h3>Email_Bakery@gmail.com</h3>
+                <h3>Address : 12,,north city-001</h3>
+                <div class="footer_social_links">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <p>© 2025 Bakery. co. All rights reserved.</p>
+            <h3>Terms & Conditions | Privacy Policy</h3>
+        </div>
+    </footer>
+
+    <!-- ====================== JS ==================== -->
+    <script src="script.js"></script>
+</body>
+</html>

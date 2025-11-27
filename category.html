@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakery Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ====================== HEADER ==================== -->
+    <header>
+        <div class="header_container_1">
+            <h2>Free Deliver Above 999</h2>
+            <h2>Get 25%Off for first order</h2>
+            <h2 class="green_blink">Call-123-456-789</h2>
+        </div>
+        <div class="header_container_2">
+            <div class="header_part_1">
+                <h2>Bakery</h2>
+            </div>
+            <div class="header_part_2">
+                <div class="header_part_2_top" id="header-placeholder-change">
+                    <input type="text" placeholder="Search Product">
+                    <i class="fa-solid fa-magnifying-glass" onclick="openPage()"></i>
+                </div>
+                <div class="header_part_2_bottom">
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="category.html" class="header_link_active">Categories</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="header_part_3">
+                <img src="assets/pexels-cristian-rojas-8446838.png" alt="Header Profile Image" id="header-img">
+                <div class="header_image_popup" id="header-image-popup">
+                    <h2>My Accounts</h2>
+                    <ul>
+                        <li><a href="personal.html">Personal Information</a></li>
+                        <li><a href="myorder.html">My Order</a></li>
+                        <li><a href="tracking.html">Tracking Order</a></li>
+                        <li><a href="password.html">Password Manager</a></li>
+                        <li><a href="logout.html">Logout</a></li>
+                    </ul>
+                </div>
+                <i class="fa-regular fa-heart" onclick="window.location.href='whislist.html'"></i>
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <i class="fa-regular fa-bell" id="header-icon"></i>
+                <div id="header-icon-container">
+                    <button id="header-icon-container-close-btn">X</button>
+                    <h3>Today’s Special: 20% Off All Brownies & Biscuits — Limited Time Only!</h3>
+                    <p>
+                        Swing by or order online to enjoy our freshly baked treats at a special price. 
+                        Offer valid until 6 PM today — don’t miss out on the warm, chocolatey goodness!.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== SHOP SECTION 1 ==================== -->
+    <div class="shop_section_1_container" id="shop-container-1">
+        <img src="assets/Homemade pastries and cakes in pastry shop _ Premium AI-generated image 2.png" alt="Shop Section 1 Image">
+        <div class="blink_overlay"></div>
+    </div>
+
+    <!-- ===================== SHOP SECTION 2 ==================== -->
+    <div class="shop_section_2">
+        <h2>Shop Categories</h2>
+        <div class="shop_section_2_container">
+            <div class="shop_section_2_left">
+                <h1 onclick="window.location.href='shop.html'">Shop Categories<i class="fa-solid fa-angle-down"></i></h1>
+                <img src="assets/Frame 427318967.png" alt="Shop Section 2 Left Image">
+                <div class="blink_overlay_1"></div>
+            </div>
+            <div class="shop_section_2_right">
+                <div class="shop_section_2_right_container">
+                    <div class="shop_section_2_right_card">
+                        <img src="assets/decorated doughnuts,food,gourmet desserts,donut… 1.png" alt="Pastries">
+                        <i class="fa-regular fa-heart heart_change_icon"></i>
+                        <h2>Pastries</h2>
+                        <div class="shop_section_2_right_card_flex">
+                            <h2>$349</h2>
+                            <h2 onclick="window.location.href='cart.html'">Add <i class="ri-shopping-bag-4-line"></i></h2>
+                        </div>
+                        <button onclick="window.location.href='cart.html'">Buy Now</button>
+                    </div>
+                    <div class="shop_section_2_right_card">
+                        <img src="assets/aef2fbe6-dabf-4bfb-99e7-940853ecd7f6 1.png" alt="Bread and biscuits">
+                        <i class="fa-regular fa-heart heart_change_icon"></i>
+                        <h2>Bread and biscuits</h2>
+                        <div class="shop_section_2_right_card_flex">
+                            <h2>$747</h2>
+                            <h2 onclick="window.location.href='cart.html'">Add <i class="ri-shopping-bag-4-line"></i></h2>
+                        </div>
+                        <button onclick="window.location.href='cart.html'">Buy Now</button>
+                    </div>
+                    <div class="shop_section_2_right_card">
+                        <img src="assets/ice cream,cake,yummy,ice cream… 1.png" alt="Birthday Cakes Butter">
+                        <i class="fa-regular fa-heart heart_change_icon"></i>
+                        <h2>Birthday Cakes Butter</h2>
+                        <div class="shop_section_2_right_card_flex">
+                            <h2>$658</h2>
+                            <h2 onclick="window.location.href='cart.html'">Add <i class="ri-shopping-bag-4-line"></i></h2>
+                        </div>
+                        <button onclick="window.location.href='cart.html'">Buy Now</button>
+                    </div>
+                    <div class="shop_section_2_right_card">
+                        <img src="assets/04ec1000-7ead-4a2d-a7f2-07eeefb6f0a8 1.png" alt="Muffins & Cupcakes">
+                        <i class="fa-regular fa-heart heart_change_icon"></i>
+                        <h2>Muffins & Cupcakes</h2>
+                        <div class="shop_section_2_right_card_flex">
+                            <h2>$566</h2>
+                            <h2 onclick="window.location.href='cart.html'">Add <i class="ri-shopping-bag-4-line"></i></h2>
+                        </div>
+                        <button onclick="window.location.href='cart.html'">Buy Now</button>
+                    </div>
+                    <div class="shop_section_2_right_card">
+                        <img src="assets/Bite missing from a mini chocolate tart_ 1.png" alt="Pies & Tarts">
+                        <i class="fa-regular fa-heart heart_change_icon"></i>
+                        <h2>Pies & Tarts</h2>
+                        <div class="shop_section_2_right_card_flex">
+                            <h2>$445</h2>
+                            <h2 onclick="window.location.href='cart.html'">Add <i class="ri-shopping-bag-4-line"></i></h2>
+                        </div>
+                        <button onclick="window.location.href='cart.html'">Buy Now</button>
+                    </div>
+                    <div class="shop_section_2_right_card">
+                        <img src="assets/CHEESY SPINACH AND BACON FILLED PASTRIES… 1.png" alt="Savory Bakes">
+                        <i class="fa-regular fa-heart heart_change_icon"></i>
+                        <h2>Savory Bakes</h2>
+                        <div class="shop_section_2_right_card_flex">
+                            <h2>$398</h2>
+                            <h2 onclick="window.location.href='cart.html'">Add <i class="ri-shopping-bag-4-line"></i></h2>
+                        </div>
+                        <button onclick="window.location.href='cart.html'">Buy Now</button>
+                    </div>
+                    <div class="shop_section_2_right_card">
+                        <img src="assets/5a992a0e-6755-41f9-ba80-6cff07eada94 1.png" alt="Gift Boxes & Hampers">
+                        <i class="fa-regular fa-heart heart_change_icon"></i>
+                        <h2>Gift Boxes & Hampers</h2>
+                        <div class="shop_section_2_right_card_flex">
+                            <h2>$776</h2>
+                            <h2 onclick="window.location.href='cart.html'">Add <i class="ri-shopping-bag-4-line"></i></h2>
+                        </div>
+                        <button onclick="window.location.href='cart.html'">Buy Now</button>
+                    </div>
+                    <div class="shop_section_2_right_card">
+                        <img src="assets/Stock-Foto „Celebrating a special occasion with a… 1.png" alt="Birthday Cakes gold">
+                        <i class="fa-regular fa-heart heart_change_icon"></i>
+                        <h2>Birthday Cakes gold</h2>
+                        <div class="shop_section_2_right_card_flex">
+                            <h2>$849</h2>
+                            <h2 onclick="window.location.href='cart.html'">Add <i class="ri-shopping-bag-4-line"></i></h2>
+                        </div>
+                        <button onclick="window.location.href='cart.html'">Buy Now</button>
+                    </div>
+                    <div class="shop_section_2_right_card">
+                        <img src="assets/43e4d4a8-c99f-4234-ade2-cb90e5f45566 1.png" alt="Vegan & Gluten-Free">
+                        <i class="fa-regular fa-heart heart_change_icon"></i>
+                        <h2>Vegan & Gluten-Free</h2>
+                        <div class="shop_section_2_right_card_flex">
+                            <h2>$899</h2>
+                            <h2 onclick="window.location.href='cart.html'">Add <i class="ri-shopping-bag-4-line"></i></h2>
+                        </div>
+                        <button onclick="window.location.href='cart.html'">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ====================== FOOTER ==================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_part_1">
+                <h2>Bakery</h2>
+            </div>
+            <div class="footer_part_2">
+                <h3>Customer Service</h3>
+                <h3>My Account</h3>
+                <h3>Checkup</h3>
+                <h3>FAQ</h3>
+                <h3>Return</h3>
+            </div>
+            <div class="footer_part_3">
+                <h3>Company</h3>
+                <h3>About us</h3>
+                <h3>Blogs</h3>
+                <h3>Contact us</h3>
+                <h3>Career</h3>
+            </div>
+            <div class="footer_part_4">
+                <h3>Our information</h3>
+                <h3>Privacy</h3>
+                <h3>Terms & Condition</h3>
+                <h3>Customer Feed back</h3>
+            </div>
+            <div class="footer_part_5">
+                <h3>Mobile: 123-456-789</h3>
+                <h3>Email_Bakery@gmail.com</h3>
+                <h3>Address : 12,,north city-001</h3>
+                <div class="footer_social_links">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <p>© 2025 Bakery. co. All rights reserved.</p>
+            <h3>Terms & Conditions | Privacy Policy</h3>
+        </div>
+    </footer>
+
+    <!-- ====================== JS ==================== -->
+    <script src="script.js"></script>
+</body>
+</html>
